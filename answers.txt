@@ -1,0 +1,30 @@
+Role of Linker and Loader:
+
+* Linker:
+Links between object files and libraries to produce an executable file. It works during the build of the program.
+
+* Loader:
+Prepares the program to execute and loads the program into memory. It works when running a program.
+
+************************************************************
+
+Code Explanation:
+
+1. (Exercise 1):
+file1.c defines the hello() function and prints a message. file2.c calls hello() from main(). Compiling them together links both files
+ into one executable called output_program. Editing file1.c and recompiling updates the output.
+
+2. (Exercise 2):
+Uses fork() to create a child process. If pid == 0 it prints the child process PID, if pid > 0 it prints the parent process PID, and otherwise it prints "Fork failed!".
+
+- Exercise 3: Starts sleep 300 in the background using & and lists it with jobs.
+- Exercise 4: Finds the sleep PID with ps aux / grep sleep, stops it with kill <PID>, and checks that it stopped.
+- Exercise 5: Pauses the process with kill -STOP <PID> and resumes it with kill -CONT <PID>.
+
+6. (Makefile - simple_program):
+A simple C program that prints "This is a simple program.". After compiling, ldd simple_program shows the shared libraries loaded when the program runs.
+
+Makefile:
+Auto compiling all the C files using gcc:
+- used "make"  compiles process_creation, output_program, and simple_program.
+- "make clean" deletes the compiled executable files.

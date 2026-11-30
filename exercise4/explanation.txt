@@ -1,0 +1,5 @@
+Exercise 4: Stopping Processes
+
+- "ps aux | grep sleep" finds the PID of the sleep process.
+- "kill <PID>" stops the process using its PID.
+- Running "ps aux | grep sleep" again confirms the process is stopped.

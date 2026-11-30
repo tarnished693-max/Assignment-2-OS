@@ -1,0 +1,5 @@
+Exercise 2: in c
+This program creates a new process using fork().
+- If pid == 0, it runs in the child process and prints the child PID using getpid().
+- If pid > 0, it runs in the parent process and prints the parent PID using getpid().
+

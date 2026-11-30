@@ -1,0 +1,3 @@
+ps aux | grep sleep
+kill <PID>
+ps aux | grep sleep

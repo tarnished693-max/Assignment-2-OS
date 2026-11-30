@@ -1,0 +1,4 @@
+kill -STOP <PID>
+jobs
+kill -CONT <PID>
+jobs
