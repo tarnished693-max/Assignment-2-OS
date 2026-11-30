@@ -1,0 +1,6 @@
+Exercise 1: Role of the Linker
+
+- file1.c defines the hello() function.
+- file2.c declares hello() and calls it inside main().
+- Compiling both files together links them into one executable (output_program).
+- After changing the message in file1.c from "Hello from file1!" to "Hello from modified file1!" and recompiling, the linker produces the updated executable.

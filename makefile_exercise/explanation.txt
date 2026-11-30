@@ -1,0 +1,4 @@
+Makefile (Role of the Loader):
+
+- simple_program.c prints "This is a simple program.".
+- After compiling it, running "ldd simple_program" lists the shared libraries dynamically loaded by the loader when the program runs (such as libc.so.6).

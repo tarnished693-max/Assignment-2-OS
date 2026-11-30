@@ -1,0 +1,5 @@
+Exercise 5: Pausing and Resuming a Process
+
+- i used "kill -STOP <PID>" to pause the process without killing it.
+- "kill -CONT <PID>" to resume the paused process.
+-  "jobs" to check the process status.

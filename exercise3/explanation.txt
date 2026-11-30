@@ -1,0 +1,4 @@
+Exercise 3: Starting Processes in the Background
+
+- i did you "sleep 300 &" starts a sleep process in the background using &.
+- "jobs" to see the background Processes
